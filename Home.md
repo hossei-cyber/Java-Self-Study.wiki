@@ -1,5 +1,5 @@
 # Welcome to the Java-Self-Study wiki!
-- I have been working with a Geeks for Geeks Java course and I am already into its content.
+- I have been working with a Geeks for Geeks Java course, it is a well structured course.
 ## Day 1
 - GFG Loops
 ## Day 2
